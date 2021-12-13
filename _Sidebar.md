@@ -1,1 +1,1 @@
-[Home](https://github.com/madili/ionic-teste-app/wiki)
+[Home](Home)
